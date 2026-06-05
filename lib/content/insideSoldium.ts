@@ -1,0 +1,87 @@
+export const insideSoldium = {
+  id: "inside",
+  chapter: "—",
+  title: "من داخل المنظومة",
+  subtitle: "جولة في الواجهة الحية.",
+  subtitleLong: "جولة في الواجهة الحية — كما يراها المستخدم.",
+  scrollHint: "مرّر لاستكشاف المنظومة",
+  steps: [
+    {
+      id: "home",
+      label: "الرئيسية",
+      step: "01",
+      headline: "مركز قيادتك — في محادثة واحدة",
+      body: "رصيدك، مسارات واضحة، وإشعارات ذكية. كل شيء يبدأ من هنا.",
+      detail: "Living UI — رصيد محفوظ، أزرار مباشرة للخدمات والرصيد والإحالة.",
+      image: "/assets/home.jpg",
+    },
+    {
+      id: "services",
+      label: "الخدمات والأسعار",
+      step: "02",
+      headline: "كتalog كامل — منصة واحدة",
+      body: "أبرز المنصات: إنستغرام، تيك توك، تيليجرام، يوتيوب، X، فيسبوك — والكتalog أوسع داخل البوت. مسار: منصة → قسم → خدمة → تأكيد.",
+      detail: "من «الخدمات والأسعار» إلى تأكيد الطلب في ثوانٍ.",
+      image: "/assets/services.jpg",
+    },
+    {
+      id: "payments",
+      label: "طرق الدفع",
+      step: "03",
+      headline: "شحن بالطريقة التي تناسبك",
+      body: "بنوك مغربية، CashPlus، Wafacash، بطاقات تعبئة، USDT، PayPal — الرصيد يُسجَّل فوراً.",
+      detail: "محلي وعالمي — من هاتفك.",
+      image: "/assets/payments.jpg",
+    },
+    {
+      id: "referral",
+      label: "نظام الإحالة",
+      step: "04",
+      headline: "اربح وأنت تستخدم المنظومة",
+      body: "شارك رابطك — عمولة من 10% للناشر إلى 25% للشريك.",
+      detail: "انقل أرباحك للرصيد أو اسحبها — حد أدنى 20 درهم.",
+      image: "/assets/referral.jpg",
+    },
+    {
+      id: "support",
+      label: "الدعم",
+      step: "05",
+      headline: "متابعة ودعم — بشفافية",
+      body: "«حسابي وطلباتي» لتتبع كل طلب. «مساعدة ودعم» برقم مرجع واضح.",
+      detail: "قواعد صريحة في «اقرأ قبل الشراء».",
+      image: "/assets/support.jpg",
+    },
+  ],
+  momentum: {
+    bridge: "من الداخل إلى المشكلة التي تحلها المنظومة.",
+    next: { href: "#story", label: "تابع القصة" },
+  },
+} as const;
+
+/** Logo fragment slices — clip regions on logo-3d.webp */
+export const logoFragmentSlices = [
+  {
+    id: "frag-top",
+    clip: "polygon(18% 0%, 88% 0%, 72% 22%, 18% 22%)",
+    scatter: { x: 12, y: 8, rotate: -24 },
+    target: { x: 78, y: 18, rotate: 0 },
+    size: 88,
+    duration: 28,
+  },
+  {
+    id: "frag-mid",
+    clip: "polygon(28% 32%, 68% 32%, 78% 58%, 18% 62%)",
+    scatter: { x: 6, y: 48, rotate: -12 },
+    target: { x: 76, y: 28, rotate: 2 },
+    size: 104,
+    duration: 26,
+  },
+  {
+    id: "frag-base",
+    clip: "polygon(8% 72%, 58% 72%, 48% 100%, 0% 100%)",
+    scatter: { x: -6, y: 78, rotate: -18 },
+    target: { x: 70, y: 38, rotate: 4 },
+    size: 86,
+    duration: 34,
+  },
+] as const;

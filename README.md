@@ -1,51 +1,51 @@
-# Soldium Landing — Arabic Marketing Website
+# Soldium Landing — Site vitrine en arabe
 
-> An animated, RTL Arabic landing page for the Soldium Telegram SMM store, built with Next.js, React 19, Tailwind CSS 4, Framer Motion and GSAP.
+> Une page d'accueil animée, en arabe et de droite à gauche (RTL), pour la boutique SMM Soldium sur Telegram, construite avec Next.js, React 19, Tailwind CSS 4, Framer Motion et GSAP.
 
-[![Live demo](https://img.shields.io/badge/demo-live-success?logo=vercel)](https://soldium-landing.vercel.app)
+[![Démo en ligne](https://img.shields.io/badge/démo-en%20ligne-success?logo=vercel)](https://soldium-landing.vercel.app)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 
-**🔗 Live: [soldium-landing.vercel.app](https://soldium-landing.vercel.app)**
+**🔗 En ligne : [soldium-landing.vercel.app](https://soldium-landing.vercel.app)**
 
-Part of the **Soldium** platform:
+Fait partie de la plateforme **Soldium** :
 [🤖 Bot](https://github.com/anasselmouman/soldium-bot) ·
-[🛠 Admin Dashboard](https://github.com/anasselmouman/soldium-dashboard) ·
-[🌐 Landing Page](https://github.com/anasselmouman/soldium-landing)
+[🛠 Tableau de bord](https://github.com/anasselmouman/soldium-dashboard) ·
+[🌐 Site vitrine](https://github.com/anasselmouman/soldium-landing)
 
 ---
 
-<!-- Add a screenshot of the hero section here, e.g.:
+<!-- Ajouter ici une capture de la section d'accueil, par ex. :
 ![Soldium landing](docs/preview.png)
 -->
 
-## Highlights
+## Points forts
 
-- 🌍 **Right-to-left Arabic** layout and typography throughout.
-- 🎬 **Scroll-driven hero** — layered robot scene, particles and energy core with separate desktop and mobile scenes.
-- ♿ **Respects `prefers-reduced-motion`** — animations are scaled down for users who ask for it.
-- 📱 **Product showcase** — real bot screens displayed inside phone frames.
-- ⚡ **Performance** — WebP assets generated with `sharp` and heavy visual layers loaded lazily with `next/dynamic`.
-- 🧩 **Content separated from UI** — all copy lives in `lib/content/`, making text easy to edit or translate.
+- 🌍 **Arabe de droite à gauche** — mise en page et typographie RTL sur tout le site.
+- 🎬 **Section d'accueil animée au défilement** — scène de robot en couches, particules et noyau d'énergie, avec des scènes distinctes pour ordinateur et mobile.
+- ♿ **Respect de `prefers-reduced-motion`** — les animations sont réduites pour les utilisateurs qui le demandent.
+- 📱 **Vitrine du produit** — de vraies captures du bot affichées dans des cadres de téléphone.
+- ⚡ **Performance** — images WebP générées avec `sharp` et couches visuelles lourdes chargées à la demande avec `next/dynamic`.
+- 🧩 **Contenu séparé de l'interface** — tous les textes sont dans `lib/content/`, faciles à modifier ou à traduire.
 
-## Project structure
+## Structure du projet
 
 ```
-app/                 # Next.js App Router entry (layout, page, global styles)
+app/                 # Point d'entrée Next.js App Router (layout, page, styles globaux)
 components/
-├── hero/            # Hero scene, particles, scroll & breakpoint hooks
-├── sections/        # Page sections (story, how it works, trust, CTA, footer…)
-├── motion/          # Reusable reveal / stagger animations
-├── visual/ ui/      # Visual building blocks and UI primitives
+├── hero/            # Scène d'accueil, particules, hooks de défilement et de breakpoint
+├── sections/        # Sections de la page (histoire, fonctionnement, confiance, CTA, pied de page…)
+├── motion/          # Animations réutilisables (apparition, décalage)
+├── visual/ ui/      # Briques visuelles et composants d'interface
 lib/
-├── content/         # Arabic copy
-└── motion.ts        # Shared animation presets
-scripts/optimize-assets.mjs   # Image optimization (sharp)
+├── content/         # Textes en arabe
+└── motion.ts        # Préréglages d'animation partagés
+scripts/optimize-assets.mjs   # Optimisation des images (sharp)
 ```
 
-## Getting started
+## Démarrage
 
 ```bash
 git clone https://github.com/anasselmouman/soldium-landing.git
@@ -56,13 +56,13 @@ npm run dev          # http://localhost:3000
 
 | Script | Description |
 |---|---|
-| `npm run dev` | Start the dev server |
-| `npm run build` | Production build |
+| `npm run dev` | Lancer le serveur de développement |
+| `npm run build` | Build de production |
 | `npm run lint` | ESLint |
-| `npm run optimize:assets` | Regenerate optimized images |
+| `npm run optimize:assets` | Régénérer les images optimisées |
 
-Deployed on **Vercel**.
+Déployé sur **Vercel**.
 
-## Author
+## Auteur
 
 **Anass El Mouman** — [GitHub](https://github.com/anasselmouman)

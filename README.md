@@ -27,7 +27,7 @@ Part of the **Soldium** platform:
 - 🎬 **Scroll-driven hero** — layered robot scene, particles and energy core with separate desktop and mobile scenes.
 - ♿ **Respects `prefers-reduced-motion`** — animations are scaled down for users who ask for it.
 - 📱 **Product showcase** — real bot screens displayed inside phone frames.
-- ⚡ **Performance** — WebP assets generated with `sharp`, deferred heavy layers, static rendering.
+- ⚡ **Performance** — WebP assets generated with `sharp` and heavy visual layers loaded lazily with `next/dynamic`.
 - 🧩 **Content separated from UI** — all copy lives in `lib/content/`, making text easy to edit or translate.
 
 ## Project structure

@@ -17,9 +17,11 @@ Fait partie de la plateforme **Soldium** :
 
 ---
 
-<!-- Ajouter ici une capture de la section d'accueil, par ex. :
-![Soldium landing](docs/preview.png)
--->
+## Aperçu
+
+| Ordinateur | Mobile |
+|:---:|:---:|
+| <img src="docs/preview-desktop.jpg" width="560" alt="Section d'accueil sur ordinateur"/> | <img src="docs/preview-mobile.jpg" width="200" alt="Section d'accueil sur mobile"/> |
 
 ## Points forts
 
